@@ -1,0 +1,85 @@
+{
+ "holes": [
+  {
+   "hole": 1,
+   "par": 4,
+   "strokes": 5,
+   "putts": 2,
+   "fairway": true,
+   "gir": false,
+   "club": "driver"
+  },
+  {
+   "hole": 2,
+   "par": 3,
+   "strokes": 3,
+   "putts": 2,
+   "fairway": false,
+   "gir": true,
+   "club": "7-iron"
+  },
+  {
+   "hole": 3,
+   "par": 5,
+   "strokes": 4,
+   "putts": 1,
+   "fairway": true,
+   "gir": true,
+   "club": "driver"
+  },
+  {
+   "hole": 4,
+   "par": 4,
+   "strokes": 4,
+   "putts": 2,
+   "fairway": true,
+   "gir": true,
+   "club": "3-wood"
+  },
+  {
+   "hole": 5,
+   "par": 4,
+   "strokes": 6,
+   "putts": 3,
+   "fairway": false,
+   "gir": false,
+   "club": "driver"
+  },
+  {
+   "hole": 6,
+   "par": 3,
+   "strokes": 2,
+   "putts": 1,
+   "fairway": false,
+   "gir": true,
+   "club": "9-iron"
+  },
+  {
+   "hole": 7,
+   "par": 5,
+   "strokes": 5,
+   "putts": 2,
+   "fairway": true,
+   "gir": false,
+   "club": "driver"
+  },
+  {
+   "hole": 8,
+   "par": 4,
+   "strokes": 4,
+   "putts": 2,
+   "fairway": true,
+   "gir": true,
+   "club": "hybrid"
+  },
+  {
+   "hole": 9,
+   "par": 4,
+   "strokes": 5,
+   "putts": 2,
+   "fairway": false,
+   "gir": false,
+   "club": "driver"
+  }
+ ]
+}
