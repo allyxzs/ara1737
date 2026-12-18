@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tests, demo and chart
+        run: |
+          chmod +x bin/ara1737
+          ./bin/ara1737 --version
+          node --test tests/*.test.ts
+          ./bin/ara1737 demo
+          ./bin/ara1737 round exemplo/volta.json
+          ./bin/ara1737 grafico > /tmp/ara1737-grafico.svg
+          diff assets/grafico.svg /tmp/ara1737-grafico.svg
