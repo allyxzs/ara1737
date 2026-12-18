@@ -1,0 +1,11 @@
+import { test } from "node:test"; import assert from "node:assert/strict";
+import { analyze, DEMO, holeName } from "../src/core.ts";
+import { graficoSVG } from "../src/grafico.ts";
+test("demo round totals", () => { const r = analyze(DEMO);
+  assert.equal(r.metrics.m1, "38"); assert.equal(r.metrics.m2, "+2"); assert.equal(r.metrics.m3, "17");
+  assert.equal(r.rows.length, 9); assert.match(r.headline, /fairways 5\/7/); });
+test("hole names", () => { assert.equal(holeName(-1), "birdie"); assert.equal(holeName(0), "par"); assert.equal(holeName(2), "double bogey"); });
+test("validation", () => { assert.throws(() => analyze({ holes: [] }));
+  assert.throws(() => analyze({ holes: [{ hole: 1, par: 6, strokes: 4, putts: 2, fairway: true, gir: true, club: "driver" }] }));
+  assert.throws(() => analyze({ holes: [DEMO.holes[0], DEMO.holes[0]] })); });
+test("grafico deterministic", () => { assert.equal(graficoSVG(), graficoSVG()); assert.match(graficoSVG(), /#f87171/); });
