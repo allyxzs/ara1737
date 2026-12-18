@@ -1,0 +1,10 @@
+{
+  "name": "ara1737",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "golf score, club selection and course notes",
+  "scripts": {
+    "test": "node --test tests/*.test.ts"
+  }
+}
